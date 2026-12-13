@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>December Tracker</title>
+<meta name="theme-color" content="#2f6f5e">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAD5klEQVR4nO3c3W3bWhCF0clF+kkqSkpISkkL6Sgl3QcBgmFZssTNnzmHaz0afiA8H4Y0JZwv3379KFjqv6MvgLEJiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiHw9+gK469+fv+9+8v33z0Ou5IEv3379OPoaeO82nbdaZeQW1s7jep75hT0JqJcn4+jTkIAaeSmLJg0JiIiAuliwUTosIQEREVALHXbJMgI63rj1lIAON3Q9JSBCAjpSuH46fKYhoMOMfvO6ENAx8no6rJ8S0CGmqacEtL+Z6ikB7WyyekpAe5qvnhLQbqaspwS0j1nrKQHtYI73PfcIaFur1NN2/ZSA+utcTwloUxM/+lwJaCtnqKcEtJGT1FMC2sJ56ikBre5U9ZSA1nW2ekpAKzphPSWgtZyznhLQKk5bT3U+YGqI45Vq9o+6PtXxgKmBjlea/qOuT7W7hY11vFJu6HqqW0BjHa905kefq0YBjXW8knouGgU0EPVcdQlooOOV1PNWl4CW2b8h9bwzdkC1b0PquTV8QLVXQ+r50AwBVdW/P383zUg990wS0MVGDanngS4BrfUnXr2hw184NdcloBWtOHIfdX2qUUAr/qH7rI2566lWAVWzhjz6PKNXQNWmIfU8qeP3gS7Wug0tGKR6ntduA10d9X+Zel7SN6A6oiH1vKp1QLVvQ+pZoHtAtVdD6lmm70P0re1e66lnsQE20NUqQ7ptRT2JkQKq9Rq6RtPnnfWgRrqFXbWa+pnXTw23gS76zKzPlRxlyICqx+Q6XMPhRg2ojp6fei4GDqiOm6J6rsYOqI6YpXreGj6g2nei6nlnhoBqr7mq59YkAdX201XPh+YJqLacsXrumSqg2mbS6nlgtoCq6vvvn0a+mwkDulirIS0+Nm1Atcbs1fOpmQOqrAD1PGPygGppB+p50vwB1es1qOd5pwioXmlCPS85S0BPUs+rhvxKa+Le12Gls8zpNtCHoahnsdNtINZ1ug3EugREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQEROR/4aEZZI8h8jkAAAAASUVORK5CYII=">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADjklEQVR4nO3dy20bWRCG0fJg8vFENA5hHIpTcEYOaRYECIHWTzfZj/s6Zydo02B9qKaaxNWXr//9W/CZv1pfAP0SB5E4iMRBJA4icRCJg0gcROIgEgeROIjEQSQOInEQiYNIHETiIBIHkTiIxEEkDiJxEImDSBxE4iASB5E4iMRBJA4icRCJg0gcROIgEgeROIjEQSQOInEQiYNIHETiIBIHkTiIxEEkDiJxEImDSBxE4iASB5E4iMRBJA6iv1tfAPXrx8+PP/7z/VurK3nwxb8Obeghi496SMRtpZknZfzxt9cQRxtbZt+8D3E0sH3qbfsQx9Wa74PtxHGpN8poGJM4rjPQzrgRB5E4LjLc2ihxXGPEMkocFxi0jBLH2faX0fA5ujhONO7OuBHHWQ4po+3Hb+I4xQRllDjOMEcZ5cs+hxv6HegDm6Mv/ZRR4jjWzrXRVRkljgNNVkaJ4yjzlVHiOMSUZZQ49pu1jBLHThOXUeLYY+4yShxvm76MEsd7ViijxMET4njZImujxPGqdcqoDj+V7fY8glqsjOrqCIbOzyNYrYzq57bS+XkEC5ZRncTR+XkEa5ZRPcTR+XkEy5ZRPcTRs5XLqOZxvPrqN3/zsd3oZVTzON5wWR8DhXiS8eKoS8a2+A3lZsg46uQ+lHEzahxV9evHzzMSUcZd4zj2v5TH9qGMjwbeHHdH9aGMB+3jOOQ13d+HMn7XPo7qoA9lfKqLOKppH8pIeomjOtgfPOgojmrRh7XxRF9x1LV9KOO57uKoq/pQxh/1GEed34cytujoO6SfOuMUJWVs1OnmuDv8+boytus9jjq0D2W8pPfbyl3zBxirlVFDbI6btrNZsIwaKI5adUINjRRHNepj2SgHi6MuH9WyZdSIcdSFA1u5jBo0jrpkbIuXUePGUScPTxk1dBx12giVcTN2HHXCIJVxN3wcdeg4lfHRMI/Pt/DRybFm2Bx3pnusqeKoHX0I63ezxVFvjVkZn5owjnpx2MpI5oyjNo9cGU9MG0dtGLwynpvqT9knej4YuVurxMEbZr6tsJM4iMRBJA4icRCJg0gcROIgEgeROIjEQSQOInEQiYNIHETiIBIHkTiIxEEkDiJxEImDSBxE4iASB5E4iMRBJA4icRCJg0gcROIgEgeROIjEQSQOInEQiYNIHETiIBIHkTiIxEEkDiJxEImDSBxE4iASB5E4iMRB9D8EgQtTk71+3QAAAABJRU5ErkJggg==">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Tracker">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#faf8f5;--card:#fff;--ink:#222;--mute:#777;--line:#e6e1da;--acc:#2f6f5e;--accbg:#e3f0ec;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161615;--card:#1f1f1e;--ink:#eee;--mute:#9a9a95;--line:#333330;--acc:#6cc2aa;--accbg:#203832;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#161615;--card:#1f1f1e;--ink:#eee;--mute:#9a9a95;--line:#333330;--acc:#6cc2aa;--accbg:#203832;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,Segoe UI,Roboto,sans-serif}
+main{max-width:560px;margin:0 auto;padding:18px 16px 40px}
+h1{font-size:22px;margin:0}
+.sub{color:var(--mute);font-size:14px;margin:2px 0 14px}
+.bar{height:8px;background:var(--line);border-radius:6px;overflow:hidden;margin-bottom:4px}
+.bar i{display:block;height:100%;background:var(--acc);width:0;transition:width .3s}
+.cnt{font-size:13px;color:var(--mute);margin-bottom:16px}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);margin:20px 0 8px}
+.task{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:8px}
+.row{display:flex;gap:12px;align-items:flex-start;cursor:pointer}
+.box{flex:none;width:24px;height:24px;border:2px solid var(--mute);border-radius:7px;display:flex;align-items:center;justify-content:center;color:transparent;font-size:15px;margin-top:1px}
+.done .box{background:var(--acc);border-color:var(--acc);color:#fff}
+.done .t{text-decoration:line-through;color:var(--mute)}
+.t{flex:1}
+.tag{display:inline-block;font-size:11px;color:var(--mute);border:1px solid var(--line);border-radius:10px;padding:0 7px;margin-left:6px;vertical-align:1px}
+.hint{font-size:13px;color:var(--mute)}
+textarea,input[type=text]{width:100%;margin-top:8px;padding:9px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;font-size:14px}
+textarea{min-height:56px;resize:vertical}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center;font-size:12px;color:var(--mute)}
+.week div b{display:block;margin-top:4px;padding:6px 0;border-radius:8px;background:var(--line);color:var(--ink);font-weight:600}
+.week .full b{background:var(--acc);color:#fff}
+.week .today b{outline:2px solid var(--acc)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+.del{border-top:1px solid var(--line);padding:8px 0;font-size:14px}
+.del:first-child{border-top:0}
+.del small{color:var(--mute);display:block}
+.btns{display:flex;gap:8px}.btns button,.btns label{flex:1;text-align:center;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
+.note{background:var(--accbg);border-radius:10px;padding:10px;font-size:13px;margin-top:16px}
+</style>
+</head>
+<body>
+<main>
+<h1>December Tracker</h1>
+<div class="sub" id="date"></div>
+<div class="bar"><i id="fill"></i></div>
+<div class="cnt" id="cnt"></div>
+<div id="list"></div>
+
+<h2>What got in the way today?</h2>
+<div class="panel"><input type="text" id="blocker" placeholder="One line is enough"></div>
+
+<h2>Last 7 days</h2>
+<div class="panel"><div class="week" id="week"></div><div class="hint" style="margin-top:8px">Counts daily habits only. Green means all done.</div></div>
+
+<h2>Deliverables saved</h2>
+<div class="panel" id="dels"></div>
+
+<h2>Backup</h2>
+<div class="panel"><div class="btns"><button onclick="exportData()">Export backup</button><label>Import backup<input type="file" accept="application/json" id="imp" hidden></label></div><div class="hint" style="margin-top:8px">Export now and then. Clearing browser data erases your history.</div></div>
+
+<div class="note">Reminders: a page can’t notify you. Set three repeating phone alarms, morning, afternoon and evening, labelled with the block name.</div>
+</main>
+<script>
+var TASKS=[
+{id:'writing',b:'m',kind:'daily',txt:'Writing & Persuasive Communication: Part 0 / writing practice',out:true,ph:'What did you write or finish?'},
+{id:'qbank',b:'m',kind:'once',txt:'Create the environment research question bank',out:true,ph:'Paste a link or a few questions'},
+{id:'compare',b:'a',kind:'once',txt:'Compare the four WhatsApp audience-building models',out:true,ph:'Which one(s) look best, and why?'},
+{id:'profile',b:'a',kind:'once',txt:'Choose and set up the WhatsApp Business profile'},
+{id:'status',b:'a',kind:'once',txt:'Prepare the first few Status updates',out:true,ph:'Paste a draft or a link'},
+{id:'shortlist',b:'a',kind:'once',txt:'Create a shortlist of B2B SaaS and AI companies to study',out:true,ph:'List the companies'},
+{id:'journal',b:'e',kind:'daily',txt:'Seven-day physical and digital environment journal',out:true,ph:'What influenced your thoughts today?'},
+{id:'spend',b:'e',kind:'daily',txt:'Track personal spending'},
+{id:'relate',b:'e',kind:'daily',txt:'Relationship-building practice (start a useful conversation)'},
+{id:'weekly',b:'e',kind:'once',txt:'Set up a weekly planning and review routine'}
+];
+var BLOCKS={m:'Morning · learning',a:'Afternoon · doing',e:'Evening · connecting and reflecting'};
+var KEY='dec-tracker-v1',S={days:{},once:{}};
+try{var raw=localStorage.getItem(KEY);if(raw)S=JSON.parse(raw)}catch(e){}
+S.days=S.days||{};S.once=S.once||{};
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function ds(d){var m=d.getMonth()+1,x=d.getDate();return d.getFullYear()+'-'+(m<10?'0':'')+m+'-'+(x<10?'0':'')+x}
+var today=ds(new Date());
+function day(k){return S.days[k]||(S.days[k]={done:{},notes:{},blocker:''})}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function isDone(t){return t.kind==='once'?!!S.once[t.id]:!!day(today).done[t.id]}
+function getNote(t){return t.kind==='once'?((S.once[t.id]||{}).note||''):(day(today).notes[t.id]||'')}
+function toggle(id){
+ var t=TASKS.filter(function(x){return x.id===id})[0];
+ if(t.kind==='once'){if(S.once[id])delete S.once[id];else S.once[id]={date:today,note:''}}
+ else{var d=day(today);if(d.done[id])delete d.done[id];else d.done[id]=1}
+ save();render();
+}
+function setNote(id,v){
+ var t=TASKS.filter(function(x){return x.id===id})[0];
+ if(t.kind==='once'){if(!S.once[id])S.once[id]={date:today};S.once[id].note=v}
+ else day(today).notes[id]=v;
+ save();renderDels();
+}
+function render(){
+ var d=new Date();
+ document.getElementById('date').textContent=d.toLocaleDateString(undefined,{weekday:'long',month:'long',day:'numeric'});
+ var html='',n=0;
+ ['m','a','e'].forEach(function(b){
+  html+='<h2>'+BLOCKS[b]+'</h2>';
+  TASKS.filter(function(t){return t.b===b}).forEach(function(t){
+   var dn=isDone(t);if(dn)n++;
+   html+='<div class="task'+(dn?' done':'')+'"><div class="row" onclick="toggle(\''+t.id+'\')"><div class="box">✓</div><div class="t">'+esc(t.txt)+'<span class="tag">'+(t.kind==='daily'?'daily':'one-time')+'</span></div></div>';
+   if(t.out)html+='<textarea placeholder="'+esc(t.ph)+'" oninput="setNote(\''+t.id+'\',this.value)">'+esc(getNote(t))+'</textarea>';
+   html+='</div>';
+  });
+ });
+ document.getElementById('list').innerHTML=html;
+ document.getElementById('fill').style.width=(n/TASKS.length*100)+'%';
+ document.getElementById('cnt').textContent=n+' of '+TASKS.length+' done';
+ var bl=document.getElementById('blocker');bl.value=day(today).blocker||'';
+ var dl=TASKS.filter(function(t){return t.kind==='daily'}).length,w='';
+ for(var i=6;i>=0;i--){
+  var x=new Date();x.setDate(x.getDate()-i);var k=ds(x),dd=S.days[k],c=dd?Object.keys(dd.done).length:0;
+  w+='<div class="'+(c>=dl?'full ':'')+(k===today?'today':'')+'">'+x.toLocaleDateString(undefined,{weekday:'narrow'})+'<b>'+c+'/'+dl+'</b></div>';
+ }
+ document.getElementById('week').innerHTML=w;
+ renderDels();
+}
+function renderDels(){
+ var items=[];
+ TASKS.forEach(function(t){
+  if(!t.out)return;
+  if(t.kind==='once'){var o=S.once[t.id];if(o&&o.note)items.push({d:o.date,t:t.txt,n:o.note})}
+  else Object.keys(S.days).forEach(function(k){var v=S.days[k].notes[t.id];if(v)items.push({d:k,t:t.txt,n:v})});
+ });
+ items.sort(function(a,b){return a.d<b.d?1:-1});
+ document.getElementById('dels').innerHTML=items.length?items.map(function(i){return '<div class="del"><small>'+i.d+' · '+esc(i.t)+'</small>'+esc(i.n)+'</div>'}).join(''):'<div class="hint">Notes you attach to output tasks will collect here for your monthly review.</div>';
+}
+document.getElementById('blocker').addEventListener('input',function(e){day(today).blocker=e.target.value;save()});
+function exportData(){
+ var b=new Blob([JSON.stringify(S)],{type:'application/json'});
+ var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='tracker-backup-'+today+'.json';
+ document.body.appendChild(a);a.click();a.remove();
+}
+document.getElementById('imp').addEventListener('change',function(e){
+ var f=e.target.files[0];if(!f)return;
+ var r=new FileReader();
+ r.onload=function(){try{var o=JSON.parse(r.result);if(!o.days||!o.once)throw 0;
+  if(!confirm('Replace the data on this device with this backup?'))return;
+  S=o;save();render()}catch(x){alert('That file is not a valid backup.')}};
+ r.readAsText(f);
+});
+render();
+</script>
+</body>
+</html>
